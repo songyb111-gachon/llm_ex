@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# Results and outputs
+extraction_results/
+extraction_results_v2/
+extraction_results_test/
+extraction_final/
+extraction_visualizations/
+
+# Models
+finetuned_*/
+model_*/
+*.pt
+*.pth
+*.bin
+checkpoint-*/
+
+# Hugging Face cache
+.cache/
+transformers_cache/
+
+# Data
+*.arrow
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+
